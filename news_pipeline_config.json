@@ -1,0 +1,97 @@
+{
+  "storage": {
+    "raw_retention_days_rejected": 7,
+    "raw_retention_days_candidate": 30,
+    "rejected_log_retention_days": 30
+  },
+  "stage1_filter": {
+    "min_keyword_hits": 1,
+    "asset_keywords": [
+      "bitcoin",
+      "btc",
+      "crypto",
+      "cryptocurrency",
+      "digital asset",
+      "spot bitcoin etf",
+      "bitcoin etf",
+      "ethereum",
+      "eth",
+      "stablecoin",
+      "usdt",
+      "usdc",
+      "binance",
+      "coinbase",
+      "kraken",
+      "bybit",
+      "bitget",
+      "okx",
+      "hack",
+      "exploit"
+    ],
+    "macro_keywords": [
+      "fed",
+      "fomc",
+      "federal reserve",
+      "interest rate",
+      "rate decision",
+      "cpi",
+      "inflation",
+      "nfp",
+      "nonfarm payroll",
+      "jobless claims",
+      "unemployment",
+      "gdp",
+      "ppi",
+      "tariff",
+      "trade war",
+      "treasury",
+      "dollar",
+      "sec",
+      "cftc",
+      "etf",
+      "blackrock",
+      "trump",
+      "musk",
+      "tesla"
+    ],
+    "hard_reject_keywords": [
+      "sports",
+      "celebrity",
+      "movie review",
+      "recipe",
+      "weather forecast"
+    ]
+  },
+  "strategies": [
+    {
+      "strategy_id": "entry_delay_30m_sl1p5_tr1p5_be1p0",
+      "active": true,
+      "entry_delay_minutes": 30,
+      "sl_pct": 1.5,
+      "trailing_pct": 1.5,
+      "breakeven_trigger_pct": 1.0,
+      "max_hold_hours": 12,
+      "description": "Delayed entry after news whipsaw; selected from 1m/15m experiments."
+    },
+    {
+      "strategy_id": "trailing3p0_sl1p5_be1p0",
+      "active": true,
+      "entry_delay_minutes": 0,
+      "sl_pct": 1.5,
+      "trailing_pct": 3.0,
+      "breakeven_trigger_pct": 1.0,
+      "max_hold_hours": 12,
+      "description": "Wider trailing stop, baseline stop; strong 1m experiment result."
+    },
+    {
+      "strategy_id": "fixed_sl3p0_tr1p5_be1p0",
+      "active": true,
+      "entry_delay_minutes": 0,
+      "sl_pct": 3.0,
+      "trailing_pct": 1.5,
+      "breakeven_trigger_pct": 1.0,
+      "max_hold_hours": 12,
+      "description": "Wider fixed stop, baseline trailing; strong 1m experiment result."
+    }
+  ]
+}

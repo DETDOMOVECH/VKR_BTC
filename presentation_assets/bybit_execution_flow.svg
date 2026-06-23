@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M2,2 L10,6 L2,10 z" fill="#334155"/></marker></defs>
+<text x="72" y="80" font-size="40" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">После LLM-сигнала: исполнение и учет paper/demo-сделки</text>
+<text x="72" y="128" font-size="25" font-weight="400" fill="#475569" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">TO-BE контур: LLM дает решение, backend создает сигнал, Bybit Demo API исполняет ордер, БД хранит результат сделки.</text>
+<rect x="72" y="153" width="1776" height="54" rx="18" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="96" y="188" font-size="22" font-weight="400" fill="#475569" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Целевое правило входа: should_trade = true, direction = LONG/SHORT, confidence &gt;= 0.80. В прототипе жесткий порог не фиксировался.</text>
+<rect x="72" y="238" width="418" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="72" y="238" width="418" height="16" rx="8" fill="#7C3AED"/>
+<rect x="92" y="267" width="48" height="48" rx="24" fill="#F4F0FF" stroke="#7C3AED" stroke-width="2"/>
+<text x="116" y="300" font-size="26" font-weight="700" fill="#7C3AED" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">1</text>
+<text x="156" y="299" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">LLM приняла событие</text>
+<text x="281.0" y="348" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">BTC relevance</text>
+<text x="281.0" y="378" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">LONG / SHORT / NEUTRAL</text>
+<text x="281.0" y="408" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">confidence</text>
+<rect x="171.0" y="458" width="220" height="32" rx="16" fill="#F4F0FF" stroke="#7C3AED"/>
+<text x="281.0" y="481" font-size="21" font-weight="700" fill="#7C3AED" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">llm_evaluations</text>
+<rect x="524" y="238" width="419" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="524" y="238" width="419" height="16" rx="8" fill="#0284C7"/>
+<rect x="544" y="267" width="48" height="48" rx="24" fill="#EAF7FF" stroke="#0284C7" stroke-width="2"/>
+<text x="568" y="300" font-size="26" font-weight="700" fill="#0284C7" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">2</text>
+<text x="608" y="299" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Создается сигнал</text>
+<text x="733.5" y="348" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">strategy_id</text>
+<text x="733.5" y="378" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">direction</text>
+<text x="733.5" y="408" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">planned_entry_time</text>
+<text x="733.5" y="438" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">llm_confidence</text>
+<rect x="617.5" y="458" width="232" height="32" rx="16" fill="#EAF7FF" stroke="#0284C7"/>
+<text x="733.5" y="481" font-size="21" font-weight="700" fill="#0284C7" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">strategy_signals</text>
+<rect x="977" y="238" width="418" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="977" y="238" width="418" height="16" rx="8" fill="#B45309"/>
+<rect x="997" y="267" width="48" height="48" rx="24" fill="#FFF4D6" stroke="#B45309" stroke-width="2"/>
+<text x="1021" y="300" font-size="26" font-weight="700" fill="#B45309" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">3</text>
+<text x="1061" y="299" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Проверка риска</text>
+<text x="1186.0" y="348" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">дубликаты</text>
+<text x="1186.0" y="378" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">лимит риска</text>
+<text x="1186.0" y="408" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">активные позиции</text>
+<text x="1186.0" y="438" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">размер позиции</text>
+<rect x="1096.0" y="458" width="180" height="32" rx="16" fill="#FFF4D6" stroke="#B45309"/>
+<text x="1186.0" y="481" font-size="21" font-weight="700" fill="#B45309" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">risk gate</text>
+<rect x="1429" y="238" width="419" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="1429" y="238" width="419" height="16" rx="8" fill="#16A34A"/>
+<rect x="1449" y="267" width="48" height="48" rx="24" fill="#EAF8EA" stroke="#16A34A" stroke-width="2"/>
+<text x="1473" y="300" font-size="26" font-weight="700" fill="#16A34A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">4</text>
+<text x="1513" y="299" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Запрос в Bybit</text>
+<text x="1638.5" y="348" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">POST /v5/order/create</text>
+<text x="1638.5" y="378" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">Market order</text>
+<text x="1638.5" y="408" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">Buy для LONG</text>
+<text x="1638.5" y="438" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">Sell для SHORT</text>
+<rect x="1534.5" y="458" width="208" height="32" rx="16" fill="#EAF8EA" stroke="#16A34A"/>
+<text x="1638.5" y="481" font-size="21" font-weight="700" fill="#16A34A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">Bybit Demo API</text>
+<rect x="1429" y="585" width="419" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="1429" y="585" width="419" height="16" rx="8" fill="#16A34A"/>
+<rect x="1449" y="614" width="48" height="48" rx="24" fill="#EAF8EA" stroke="#16A34A" stroke-width="2"/>
+<text x="1473" y="647" font-size="26" font-weight="700" fill="#16A34A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">5</text>
+<text x="1513" y="646" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Открытие позиции</text>
+<text x="1638.5" y="695" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">BTCUSDT</text>
+<text x="1638.5" y="725" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">qty</text>
+<text x="1638.5" y="755" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">entry_time / price</text>
+<rect x="1548.5" y="805" width="180" height="32" rx="16" fill="#EAF8EA" stroke="#16A34A"/>
+<text x="1638.5" y="828" font-size="21" font-weight="700" fill="#16A34A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">paper/demo</text>
+<rect x="977" y="585" width="418" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="977" y="585" width="418" height="16" rx="8" fill="#0284C7"/>
+<rect x="997" y="614" width="48" height="48" rx="24" fill="#EAF7FF" stroke="#0284C7" stroke-width="2"/>
+<text x="1021" y="647" font-size="26" font-weight="700" fill="#0284C7" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">6</text>
+<text x="1061" y="646" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Сопровождение</text>
+<text x="1186.0" y="695" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">stop-loss</text>
+<text x="1186.0" y="725" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">trailing stop</text>
+<text x="1186.0" y="755" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">breakeven</text>
+<text x="1186.0" y="785" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">max hold</text>
+<rect x="1082.0" y="805" width="208" height="32" rx="16" fill="#EAF7FF" stroke="#0284C7"/>
+<text x="1186.0" y="828" font-size="21" font-weight="700" fill="#0284C7" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">strategy rules</text>
+<rect x="524" y="585" width="419" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="524" y="585" width="419" height="16" rx="8" fill="#EA580C"/>
+<rect x="544" y="614" width="48" height="48" rx="24" fill="#FFF0E8" stroke="#EA580C" stroke-width="2"/>
+<text x="568" y="647" font-size="26" font-weight="700" fill="#EA580C" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">7</text>
+<text x="608" y="646" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Закрытие сделки</text>
+<text x="733.5" y="695" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">stop-loss</text>
+<text x="733.5" y="725" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">trailing</text>
+<text x="733.5" y="755" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">breakeven</text>
+<text x="733.5" y="785" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">timeout</text>
+<rect x="643.5" y="805" width="180" height="32" rx="16" fill="#FFF0E8" stroke="#EA580C"/>
+<text x="733.5" y="828" font-size="21" font-weight="700" fill="#EA580C" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">exit logic</text>
+<rect x="72" y="585" width="418" height="260" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="72" y="585" width="418" height="16" rx="8" fill="#0F766E"/>
+<rect x="92" y="614" width="48" height="48" rx="24" fill="#E8F6F2" stroke="#0F766E" stroke-width="2"/>
+<text x="116" y="647" font-size="26" font-weight="700" fill="#0F766E" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">8</text>
+<text x="156" y="646" font-size="29" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Учет результата</text>
+<text x="281.0" y="695" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">pnl_pct</text>
+<text x="281.0" y="725" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">exit_reason</text>
+<text x="281.0" y="755" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">MFE / MAE</text>
+<text x="281.0" y="785" font-size="24" font-weight="400" fill="#334155" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">status</text>
+<rect x="189.0" y="805" width="184" height="32" rx="16" fill="#E8F6F2" stroke="#0F766E"/>
+<text x="281.0" y="828" font-size="21" font-weight="700" fill="#0F766E" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">paper_trades</text>
+<line x1="498" y1="368.0" x2="512" y2="368.0" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="951" y1="368.0" x2="965" y2="368.0" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1403" y1="368.0" x2="1417" y2="368.0" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1638.5" y1="514" x2="1638.5" y2="569" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="1421" y1="715.0" x2="1407" y2="715.0" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="969" y1="715.0" x2="955" y2="715.0" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="516" y1="715.0" x2="502" y2="715.0" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+<rect x="72" y="925" width="1776" height="78" rx="20" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="104" y="976" font-size="25" font-weight="700" fill="#111827" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">Таблицы учета в БД:</text>
+<rect x="430" y="943" width="330" height="42" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="595" y="972" font-size="21" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">llm_evaluations</text>
+<text x="595" y="999" font-size="22" font-weight="400" fill="#475569" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">решение модели</text>
+<text x="812" y="975" font-size="25" font-weight="700" fill="#64748B" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">→</text>
+<rect x="900" y="943" width="330" height="42" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="1065" y="972" font-size="21" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">strategy_signals</text>
+<text x="1065" y="999" font-size="22" font-weight="400" fill="#475569" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">план сделки</text>
+<text x="1282" y="975" font-size="25" font-weight="700" fill="#64748B" text-anchor="start" font-family="Arial, Segoe UI, sans-serif">→</text>
+<rect x="1370" y="943" width="330" height="42" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="1535" y="972" font-size="21" font-weight="700" fill="#0F172A" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">paper_trades</text>
+<text x="1535" y="999" font-size="22" font-weight="400" fill="#475569" text-anchor="middle" font-family="Arial, Segoe UI, sans-serif">фактический результат</text>
+</svg>
