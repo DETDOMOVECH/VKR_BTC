@@ -9,6 +9,7 @@ __pycache__/
 
 runtime_outputs/browser_profiles/
 runtime_outputs/*.sqlite
+!runtime_outputs/btc_news_pipeline.sqlite
 runtime_outputs/*cache*.json
 runtime_outputs/*candles*.json
 runtime_outputs/*truthsocial*
